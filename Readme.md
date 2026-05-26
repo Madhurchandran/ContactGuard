@@ -1,0 +1,1 @@
+A lightweight, privacy-focused Android call-screening utility that automatically silences and blocks all incoming calls from numbers not found in your contacts, ensuring peace of mind and complete control over your phone.
